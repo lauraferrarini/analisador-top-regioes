@@ -1,15 +1,437 @@
 # 📊 Relatório Letras - México - 26/12/2026
 
+## 🚨 🚨 EXPLOSÃO NO TOP: SUBIDAS ABSURDAS (+400 posições) 🚨 🚨
+> ### 💥 **Arrorró Mi Niño** — *Canciones Infantiles*
+> 🛑 **Subida histórica!** Saltou de 559º direto para **62º** (🔼 **+497** posições)
+
+> ### 💥 **Christmas Tree** — *V*
+> 🛑 **Subida histórica!** Saltou de 759º direto para **304º** (🔼 **+455** posições)
+
+> ### 💥 **Merry Christmas, Please Don't Call** — *Bleachers*
+> 🛑 **Subida histórica!** Saltou de 821º direto para **368º** (🔼 **+453** posições)
+
+> ### 💥 **Merry Christmas, i miss you** — *Alex Crichton*
+> 🛑 **Subida histórica!** Saltou de 935º direto para **518º** (🔼 **+417** posições)
+
 ## 🔥 Grandes Saltos (+200 a 400 posições)
-- Nenhuma música com grande salto nesta faixa hoje.
+- **En Tu Perra Vida (part. Lenin Ramírez)** (Grupo Firme): Subiu de 863º para **478º** (🔥 +385 posições)
+- **What If I Call** (Alex Crichton): Subiu de 595º para **232º** (🔥 +363 posições)
+- **En El Portal de Belén** (Villancicos): Subiu de 959º para **639º** (🔥 +320 posições)
+- **El Último Trago** (José Alfredo Jiménez): Subiu de 908º para **602º** (🔥 +306 posições)
+- **A Nonsense Christmas** (Sabrina Carpenter): Subiu de 693º para **390º** (🔥 +303 posições)
+- **Gloria Gloria A Dios En El Cielo** (Canciones Religiosas): Subiu de 858º para **561º** (🔥 +297 posições)
+- **Una vez más** (Conjunto Primavera): Subiu de 949º para **652º** (🔥 +297 posições)
+- **December Magic** (Peaceful Revieries): Subiu de 763º para **477º** (🔥 +286 posições)
+- **Alegres de Corazón** (Villancicos): Subiu de 770º para **495º** (🔥 +275 posições)
+- **Tu Última Canción** (Los Temerarios): Subiu de 773º para **508º** (🔥 +265 posições)
+- **Olvidame y Pega La Vuelta** (Pimpinela): Subiu de 845º para **583º** (🔥 +262 posições)
+- **Amarga Navidad** (José Alfredo Jiménez): Subiu de 811º para **555º** (🔥 +256 posições)
+- **Un Puño de Tierra** (Antonio Aguilar): Subiu de 917º para **661º** (🔥 +256 posições)
+- **Al Diablo Lo Nuestro** (Espinoza Paz): Subiu de 877º para **625º** (🔥 +252 posições)
+- **Diséñame** (Joan Sebastian): Subiu de 998º para **746º** (🔥 +252 posições)
+- **Aquel Nap ZzZz** (Rauw Alejandro): Subiu de 791º para **551º** (🔥 +240 posições)
+- **Con Él** (Jenni Rivera): Subiu de 727º para **490º** (🔥 +237 posições)
+- **Lo Intentamos** (Espinoza Paz): Subiu de 775º para **538º** (🔥 +237 posições)
+- **El Perro Negro** (José Alfredo Jiménez): Subiu de 995º para **769º** (🔥 +226 posições)
+- **O Holy Night** (Christmas Carols): Subiu de 721º para **503º** (🔥 +218 posições)
+- **Tres Veces Te Engañe** (Paquita La Del Barrio): Subiu de 463º para **252º** (🔥 +211 posições)
+- **Mi Enemigo El Amor** (Pancho Barraza): Subiu de 818º para **609º** (🔥 +209 posições)
+- **Castillos** (Amanda Miguel): Subiu de 585º para **379º** (🔥 +206 posições)
+- **Prisión De Amor** (Los Tigres Del Norte): Subiu de 953º para **747º** (🔥 +206 posições)
+- **Maracas (part. Alberto Vázquez)** (Joan Sebastian): Subiu de 746º para **541º** (🔥 +205 posições)
+- **Una Página Más** (Los Cadetes de Linares): Subiu de 948º para **743º** (🔥 +205 posições)
+- **En Tu Mente** (Herencia De Grandes): Subiu de 945º para **742º** (🔥 +203 posições)
+- **Como Una Novela** (Los Acosta): Subiu de 639º para **438º** (🔥 +201 posições)
 
 ## 📈 Subidas Significativas (100 a 200 posições)
-- Nenhuma subida nesta faixa hoje.
+- **It's Beginning To Look a Lot Like Christmas** (Michael Bublé): Subiu de 608º para **408º** (📈 +200 posições)
+- **Cosas Del Amor (part. Vikki Carr)** (Ana Gabriel): Subiu de 633º para **436º** (📈 +197 posições)
+- **El Beneficio de La Duda** (Grupo Firme): Subiu de 751º para **554º** (📈 +197 posições)
+- **El Ruido de Tus Zapatos** (La Arrolladora Banda El Limón De René Camacho): Subiu de 782º para **585º** (📈 +197 posições)
+- **Golpes En El Corazón** (Los Tigres Del Norte): Subiu de 769º para **575º** (📈 +194 posições)
+- **Polvo Rosita** (Lenin Ramírez): Subiu de 745º para **553º** (📈 +192 posições)
+- **No Hay Novedad** (Los Cadetes de Linares): Subiu de 471º para **283º** (📈 +188 posições)
+- **A Pesar de Todo** (Vicente Fernández): Subiu de 835º para **649º** (📈 +186 posições)
+- **Sola Con Mi Soledad** (Marisela): Subiu de 824º para **645º** (📈 +179 posições)
+- **Abrázame Muy Fuerte** (Juan Gabriel): Subiu de 792º para **617º** (📈 +175 posições)
+- **Snow Flower (feat. Peakboy)** (V): Subiu de 336º para **165º** (📈 +171 posições)
+- **Qué Agonía (part. Ángela Aguilar)** (Yuridia): Subiu de 391º para **227º** (📈 +164 posições)
+- **Él (Him)** (José José): Subiu de 481º para **320º** (📈 +161 posições)
+- **Yo No Sé Qué Me Pasó** (Juan Gabriel): Subiu de 654º para **494º** (📈 +160 posições)
+- **La Martina** (Antonio Aguilar): Subiu de 784º para **628º** (📈 +156 posições)
+- **Fue en un café** (Los Apson): Subiu de 672º para **519º** (📈 +153 posições)
+- **Ayúdame** (LOS DOS DE TAMAULIPAS): Subiu de 966º para **814º** (📈 +152 posições)
+- **Al Final Del Día** (Grupo Firme): Subiu de 830º para **681º** (📈 +149 posições)
+- **Mírame** (Jenni Rivera): Subiu de 607º para **460º** (📈 +147 posições)
+- **Que Te Vaya Bonito** (Vicente Fernández): Subiu de 975º para **832º** (📈 +143 posições)
+- **T.Q.S. Villancico (part. Villax, Drama Theme y Rich Vagos)** (Gera MX): Subiu de 505º para **363º** (📈 +142 posições)
+- **Disfruté Engañarte** (La Adictiva): Subiu de 598º para **457º** (📈 +141 posições)
+- **Con Los Ojos Cerrados** (Gloria Trevi): Subiu de 490º para **353º** (📈 +137 posições)
+- **Mi Complice** (Los Cardenales de Nuevo León): Subiu de 781º para **644º** (📈 +137 posições)
+- **Feliz Navidad** (José Feliciano): Subiu de 506º para **370º** (📈 +136 posições)
+- **El columpio** (Los Alegres de La Sierra): Subiu de 450º para **315º** (📈 +135 posições)
+- **Ven Porque Te Necesito** (Los Temerarios): Subiu de 910º para **776º** (📈 +134 posições)
+- **Thriller** (Michael Jackson): Subiu de 887º para **754º** (📈 +133 posições)
+- **Coleccionando Heridas (part. Marco Antonio Solís)** (KAROL G): Subiu de 551º para **419º** (📈 +132 posições)
+- **A Cambio de Qué** (Marisela): Subiu de 859º para **729º** (📈 +130 posições)
+- **El Mayor de Los Ranas (part. JR Torres)** (Victor Valverde): Subiu de 537º para **410º** (📈 +127 posições)
+- **Mil Heridas** (Banda Cuisillos de Arturo Macias): Subiu de 299º para **173º** (📈 +126 posições)
+- **Luz de Día** (Los Enanitos Verdes): Subiu de 532º para **406º** (📈 +126 posições)
+- **Es Demasiado Tarde** (Ana Gabriel): Subiu de 827º para **701º** (📈 +126 posições)
+- **Amor** (Emmanuel Cortes): Subiu de 889º para **763º** (📈 +126 posições)
+- **Belleza de Cantina** (Los Cardenales de Nuevo León): Subiu de 470º para **345º** (📈 +125 posições)
+- **La Chancla** (Antonio Aguilar): Subiu de 555º para **430º** (📈 +125 posições)
+- **Hacer El Amor Con Otro** (Alejandra Guzmán): Subiu de 919º para **794º** (📈 +125 posições)
+- **Tu Nuevo Cariñito** (Los Caminantes): Subiu de 936º para **812º** (📈 +124 posições)
+- **Sufriendo a Solas** (Jenni Rivera): Subiu de 329º para **206º** (📈 +123 posições)
+- **Así No Te Amará Jamás** (Amanda Miguel): Subiu de 412º para **289º** (📈 +123 posições)
+- **A Lo Mejor** (Banda MS de Sergio Lizárraga): Subiu de 448º para **327º** (📈 +121 posições)
+- **Llama Por Favor** (Alejandra Guzmán): Subiu de 714º para **593º** (📈 +121 posições)
+- **Y LLORO** (Junior H): Subiu de 901º para **780º** (📈 +121 posições)
+- **Mi Historia Entre Tus Dedos** (Gianluca Grignani): Subiu de 666º para **546º** (📈 +120 posições)
+- **Veinticinco Rosas** (Joan Sebastian): Subiu de 327º para **208º** (📈 +119 posições)
+- **Mujeres Divinas** (Vicente Fernández): Subiu de 409º para **294º** (📈 +115 posições)
+- **Simplemente Amigos** (Ana Gabriel): Subiu de 596º para **481º** (📈 +115 posições)
+- **Se Fue** (Laura Pausini): Subiu de 865º para **751º** (📈 +114 posições)
+- **Devuélveme a Mi Chica** (Hombres G): Subiu de 695º para **584º** (📈 +111 posições)
+- **Santa Claus Le Dio Un Beso a Mamá** (Los Mier): Subiu de 383º para **273º** (📈 +110 posições)
+- **Preso** (José José): Subiu de 523º para **413º** (📈 +110 posições)
+- **Resulta** (Jenni Rivera): Subiu de 256º para **147º** (📈 +109 posições)
+- **No Hay Novedad** (Los Cadetes de Linares): Subiu de 272º para **163º** (📈 +109 posições)
+- **Mudanzas** (Lupita D'Alessio): Subiu de 729º para **620º** (📈 +109 posições)
+- **Aunque Te Duela** (Fidel Rueda): Subiu de 688º para **581º** (📈 +107 posições)
+- **Ya Me Enteré** (Reik): Subiu de 841º para **734º** (📈 +107 posições)
+- **La Mesa Del Rincón** (Los Tigres Del Norte): Subiu de 484º para **380º** (📈 +104 posições)
+- **Recostada En La Cama** (El Chapo De Sinaloa): Subiu de 718º para **614º** (📈 +104 posições)
+- **Amor Eterno** (Rocío Durcal): Subiu de 831º para **728º** (📈 +103 posições)
+- **Mi Corazón Es Tuyo (part. Kaay)** (Axel): Subiu de 941º para **838º** (📈 +103 posições)
+- **La Otra Cara De La Moneda** (La Arrolladora Banda El Limón De René Camacho): Subiu de 457º para **355º** (📈 +102 posições)
+- **Baraja de Oro** (Chalino Sánchez): Subiu de 623º para **522º** (📈 +101 posições)
+- **Navidad Sin Ti** (Los Bukis): Subiu de 260º para **160º** (📈 +100 posições)
+- **Mary Es Mi Amor** (Leo Dan): Subiu de 454º para **354º** (📈 +100 posições)
 
 ## 🌱 Pequenas Subidas (Abaixo de 100 posições)
 > Omitindo oscilações menores ou iguais a 2 posições.
 
-- Sem oscilações relevantes para cima hoje.
+- **Calico Christmas** (Lana Del Rey): 198º → **99º** (+99)
+- **Acá Entre Nos** (Vicente Fernández): 407º → **309º** (+98)
+- **Dinosaurios (part. Raúl Beltran)** (Grupo Firme): 624º → **527º** (+97)
+- **O Me Voy o Te Vas** (Marco Antonio Solís): 787º → **690º** (+97)
+- **EL AMOR DE SU VIDA (part. Grupo Firme)** (Grupo Frontera): 394º → **298º** (+96)
+- **La Misma** (Vicente Fernández): 402º → **307º** (+95)
+- **Regalo de Dios** (Julión Álvarez y Su Norteño Banda): 634º → **540º** (+94)
+- **Underneath The Tree** (Kelly Clarkson): 326º → **233º** (+93)
+- **Si No Te Hubieras Ido** (Marco Antonio Solís): 513º → **420º** (+93)
+- **Paloma Negra** (Lola Beltrán): 802º → **710º** (+92)
+- **Frecuencia** (Los Dareyes de La Sierra): 825º → **733º** (+92)
+- **Mi Gusto Es** (Antonio Aguilar): 498º → **407º** (+91)
+- **Desvelado** (Bobby Pulido): 552º → **461º** (+91)
+- **Soy Tu Amante y Que** (Sergio Vega): 855º → **764º** (+91)
+- **Por Mujeres Como Tú** (Pepe Aguilar): 519º → **429º** (+90)
+- **Mi Adolescencia a Los 40** (Grupo Laberinto): 737º → **647º** (+90)
+- **Dile** (El Lobito de Sinaloa): 942º → **853º** (+89)
+- **Gloria In Excelsis Deo (3)** (Villancicos): 221º → **133º** (+88)
+- **Historia de Taxi** (Ricardo Arjona): 554º → **466º** (+88)
+- **Soy Lo Peor** (Cardenales de Nuevo León): 571º → **483º** (+88)
+- **A Mis Enemigos** (Valentín Elizalde): 603º → **516º** (+87)
+- **El Rey** (Vicente Fernández): 497º → **411º** (+86)
+- **Costumbres** (Rocío Durcal): 807º → **722º** (+85)
+- **Tu Dama De Hierro** (Marisela): 350º → **269º** (+81)
+- **El Palomito** (Los Cadetes de Linares): 533º → **452º** (+81)
+- **We Wish You a Merry Christmas** (Villancicos): 368º → **288º** (+80)
+- **Amor Factura (part. Grupo Firme)** (Ricardo Arjona): 897º → **817º** (+80)
+- **El Triste** (José José): 392º → **313º** (+79)
+- **Regalo De Reyes** (Los Cadetes de Linares): 549º → **472º** (+77)
+- **take me home (4 christmas)** (Olivia Rodrigo): 188º → **112º** (+76)
+- **L-O-V-E** (Michael Bublé): 268º → **192º** (+76)
+- **Fuiste Mala** (Kumbia Kings): 754º → **678º** (+76)
+- **Dos Botellas de Mezcal** (Valentín Elizalde): 347º → **272º** (+75)
+- **Hablando Claro (part. Grupo Recluta)** (Grupo Firme): 493º → **418º** (+75)
+- **Mi Amigo El de Arriba** (Los Inquietos Del Norte): 800º → **725º** (+75)
+- **Invéntame** (Marco Antonio Solís): 840º → **765º** (+75)
+- **Así Fue** (Juan Gabriel): 330º → **256º** (+74)
+- **Feliz Navidad** (Villancicos): 385º → **311º** (+74)
+- **Mi Linda Esposa** (Los Tigres Del Norte): 918º → **844º** (+74)
+- **Ni Dada La Quiero** (Los Invasores de Nuevo León): 902º → **829º** (+73)
+- **Mistletoe** (Justin Bieber): 140º → **68º** (+72)
+- **El Amar y el Querer** (José José): 676º → **605º** (+71)
+- **Beat It** (Michael Jackson): 726º → **655º** (+71)
+- **El Niño de Belén** (Un Corazón): 758º → **689º** (+69)
+- **¿Qué Me Vas A Dar?** (La Arrolladora Banda El Limón De René Camacho): 991º → **923º** (+68)
+- **Mi Talismán** (Ana Gabriel): 183º → **116º** (+67)
+- **Vete Ya** (Valentín Elizalde): 338º → **271º** (+67)
+- **Un Millón de Primaveras** (Vicente Fernández): 434º → **367º** (+67)
+- **El Precio de La Soledad** (Alfredo Olivas): 510º → **444º** (+66)
+- **Ya Lo Sé** (Jenni Rivera): 185º → **120º** (+65)
+- **Quítame Ese Hombre** (Pilar Montenegro): 286º → **221º** (+65)
+- **Mi Casa Nueva** (Los Invasores de Nuevo León): 304º → **239º** (+65)
+- **Carol Of The Bells** (Pentatonix): 332º → **267º** (+65)
+- **Camino de Guanajuato** (José Alfredo Jiménez): 524º → **459º** (+65)
+- **Y Llegaste Tu** (Banda El Recodo De Cruz Lizárraga): 814º → **749º** (+65)
+- **Cuando Muere Una Dama** (Jenni Rivera): 192º → **129º** (+63)
+- **Bohemio de Afición** (Vicente Fernández): 547º → **484º** (+63)
+- **Tu Boda (part. Fuerza Regida)** (Oscar Maydon): 681º → **618º** (+63)
+- **Que Me Entierren Cantando** (Ramón Ayala Y Sus Bravos Del Norte): 362º → **300º** (+62)
+- **Suspiros (part. El Coyote y Su Banda Tierra Santa)** (Grupo Firme): 548º → **486º** (+62)
+- **Llévame contigo** (Bobby Pulido): 558º → **496º** (+62)
+- **Las 3 Tumbas** (Los Cadetes de Linares): 640º → **578º** (+62)
+- **Ni Parientes Somos** (Los Tigres Del Norte): 199º → **138º** (+61)
+- **Santa Claus Llegó a La Ciudad** (Luis Miguel): 597º → **536º** (+61)
+- **Santa Tell Me** (Ariana Grande): 105º → **46º** (+59)
+- **Marlboro Rojo** (Fuerza Regida): 665º → **606º** (+59)
+- **La Roba Maridos** (La Sonora Dinamita): 973º → **914º** (+59)
+- **Vive** (José María Napoleón): 408º → **350º** (+58)
+- **Hasta La Miel Amarga** (Los Tiranos del Norte): 405º → **348º** (+57)
+- **Tatuajes** (Joan Sebastian): 310º → **255º** (+55)
+- **Mi Segunda Vida** (La Arrolladora Banda El Limón De René Camacho): 390º → **335º** (+55)
+- **Mijo** (Erick TQ): 444º → **389º** (+55)
+- **Un Rinconcito En El Cielo** (Ramón Ayala Y Sus Bravos Del Norte): 502º → **447º** (+55)
+- **El Pastor** (Miguel Aceves Mejía): 314º → **260º** (+54)
+- **Happy Xmas (War Is Over) (feat. Yoko Ono)** (John Lennon): 132º → **79º** (+53)
+- **¿Y Como Es Él?** (José Luis Perales): 610º → **557º** (+53)
+- **Pumped Up Kicks** (Foster The People): 874º → **821º** (+53)
+- **Tragos Amargos** (Ramón Ayala Y Sus Bravos Del Norte): 371º → **319º** (+52)
+- **Mi Mayor Anhelo** (Banda MS de Sergio Lizárraga): 414º → **362º** (+52)
+- **El Baile de Santa Claus** (Grupo Exterminador): 489º → **437º** (+52)
+- **Señora de Las Cuatro Décadas** (Ricardo Arjona): 786º → **735º** (+51)
+- **El Tamalero** (Oscar Padilla): 234º → **184º** (+50)
+- **Adeste Fideles** (Músicas Católicas): 125º → **76º** (+49)
+- **Hoy Es Navidad** (Villancicos): 283º → **234º** (+49)
+- **Lastima Que Seas Ajena** (Vicente Fernández): 464º → **415º** (+49)
+- **Dos Hojas Sin Rumbo** (Banda El Recodo De Cruz Lizárraga): 794º → **745º** (+49)
+- **Just Like Heaven** (The Cure): 898º → **849º** (+49)
+- **Angels** (Robbie Williams): 962º → **913º** (+49)
+- **No Llega El Olvido** (Jenni Rivera): 117º → **69º** (+48)
+- **Prenda Querida** (Los Cadetes de Linares): 250º → **202º** (+48)
+- **Mi Olvido** (Banda MS de Sergio Lizárraga): 422º → **374º** (+48)
+- **Playa Sola** (Los Invasores de Nuevo León): 433º → **385º** (+48)
+- **Por Una Mujer Bonita** (Los Cadetes de Linares): 678º → **631º** (+47)
+- **Ojitos Negros** (Miguel Y Miguel): 974º → **927º** (+47)
+- **Rockin' Around The Christmas Tree** (Brenda Lee): 356º → **310º** (+46)
+- **Lo Que No Fue No Será** (José José): 544º → **498º** (+46)
+- **Te Dejo En Libertad** (Ha*Ash): 913º → **867º** (+46)
+- **My Way** (Frank Sinatra): 389º → **344º** (+45)
+- **Yo Ya No Vuelvo Contigo (part. Lenin Ramirez)** (Grupo Firme): 570º → **525º** (+45)
+- **Sentimental** (Joan Sebastian): 642º → **597º** (+45)
+- **Gente de Accionar** (Grupo Codiciado): 886º → **841º** (+45)
+- **Imagine** (John Lennon): 893º → **848º** (+45)
+- **Como Le Voy Hacer (part. Luis Alfonso Partida El Yaki)** (Raúl Beltrán): 927º → **882º** (+45)
+- **Prometiste** (Pepe Aguilar): 258º → **214º** (+44)
+- **El Rengo Del Gallo Giro** (Los Tigres Del Norte): 963º → **919º** (+44)
+- **Mi Novia Se Me Está Poniendo Vieja** (Ricardo Arjona): 514º → **471º** (+43)
+- **Sueño Guajiro** (Calibre 50): 958º → **916º** (+42)
+- **Sin Él** (Marisela): 193º → **152º** (+41)
+- **El reloj** (Los Panchos): 437º → **396º** (+41)
+- **Un Hombre Normal** (Espinoza Paz): 445º → **404º** (+41)
+- **Laurita Garza** (Los Invasores de Nuevo León): 177º → **137º** (+40)
+- **Jingle Bells** (Villancicos): 277º → **237º** (+40)
+- **Whatever Will Be, Will Be (Que Sera, Sera)** (Pixies): 796º → **756º** (+40)
+- **La Mentada Contestada** (Jenni Rivera): 83º → **44º** (+39)
+- **La Banda Del Carro Rojo** (Los Tigres Del Norte): 265º → **226º** (+39)
+- **Cabrón y Vago (part. Los Dos Carnales)** (El Fantasma): 708º → **669º** (+39)
+- **Santa Claus Is Coming To Town** (Christmas Carols): 951º → **912º** (+39)
+- **Tus Mentiras** (Moy Bobadilla): 110º → **72º** (+38)
+- **Las Posadas** (Villancicos): 178º → **140º** (+38)
+- **Hallelujah** (Leonard Cohen): 397º → **359º** (+38)
+- **El águila blanca** (Los Tucanes de Tijuana): 455º → **417º** (+38)
+- **Mis Tres Viejas** (Los Tucanes de Tijuana): 566º → **528º** (+38)
+- **El Águila Blanca** (Banda MS de Sergio Lizárraga): 986º → **948º** (+38)
+- **De Contrabando** (Jenni Rivera): 161º → **124º** (+37)
+- **Que Me Lleve El Diablo** (Ramón Ayala Y Sus Bravos Del Norte): 162º → **126º** (+36)
+- **December** (Small Jam): 393º → **357º** (+36)
+- **Cuatro Meses** (La Arrolladora Banda El Limón De René Camacho): 832º → **796º** (+36)
+- **Catarino Y Los Rurales** (Valentín Elizalde): 888º → **852º** (+36)
+- **Por Amor** (Pancho Barraza): 357º → **322º** (+35)
+- **Ella** (José Alfredo Jiménez): 527º → **492º** (+35)
+- **Que Nadie Sepa** (Cardenales de Nuevo León): 499º → **465º** (+34)
+- **Nadie Es Eterno** (Antonio Aguilar): 370º → **337º** (+33)
+- **Es Por Ti** (Juanes): 689º → **656º** (+33)
+- **Vamos Pastores** (Villancicos): 82º → **50º** (+32)
+- **Se Fue La Pantera (part. Grupo Recluta)** (Grupo Firme): 235º → **203º** (+32)
+- **A Mi Manera** (Vicente Fernández): 381º → **349º** (+32)
+- **Lamberto Quintero** (Los Cadetes de Linares): 396º → **364º** (+32)
+- **Burn This Shit Down** (Travis Scott): 780º → **748º** (+32)
+- **El Baleado** (Larry Hernandez): 238º → **207º** (+31)
+- **Mi Ranchito** (Vicente Fernández): 660º → **629º** (+31)
+- **Chiquitita (Spanish Version)** (ABBA): 722º → **692º** (+30)
+- **Volveré a Amar** (Valentín Elizalde): 116º → **87º** (+29)
+- **Se Va Muriendo Mi Alma** (Marco Antonio Solís): 528º → **499º** (+29)
+- **Si tú no vuelves** (Miguel Bosé): 452º → **424º** (+28)
+- **El Hijo Desobediente** (Antonio Aguilar): 90º → **63º** (+27)
+- **Los Dos Amigos** (Los Cadetes de Linares): 220º → **194º** (+26)
+- **La Marimorena** (Villancicos): 289º → **263º** (+26)
+- **Caray** (Juan Gabriel): 290º → **264º** (+26)
+- **Dreaming Of You** (Selena): 526º → **500º** (+26)
+- **Tú Dejaste Tu Trono** (Villancicos): 850º → **824º** (+26)
+- **Seis Pies Abajo** (Banda El Recodo De Cruz Lizárraga): 214º → **189º** (+25)
+- **Ángel** (Elefante): 255º → **230º** (+25)
+- **SUPERESTRELLA** (Aitana): 346º → **321º** (+25)
+- **Sopa de Caracol** (Banda Blanca): 353º → **328º** (+25)
+- **Lonely Day** (System Of A Down): 826º → **801º** (+25)
+- **La Gran Señora** (Jenni Rivera): 56º → **32º** (+24)
+- **Capullo y Sorullo (part. América Sierra)** (La Sonora Dinamita): 478º → **454º** (+24)
+- **El 24** (Banda MS de Sergio Lizárraga): 479º → **455º** (+24)
+- **Dos Monedas** (Ramón Ayala Y Sus Bravos Del Norte): 133º → **110º** (+23)
+- **un x100to (part. Bad Bunny)** (Grupo Frontera): 223º → **200º** (+23)
+- **La Eche En Un Carrito** (Los Cadetes de Linares): 285º → **262º** (+23)
+- **El Tao Tao (feat. Super Mc)** (Edwin Luna y La Trakalosa de Monterrey): 707º → **684º** (+23)
+- **Hablemos** (Ariel Camacho): 53º → **31º** (+22)
+- **L-O-V-E** (Nat King Cole): 663º → **641º** (+22)
+- **Un Idiota** (Joan Sebastian): 144º → **123º** (+21)
+- **Billie Jean** (Michael Jackson): 344º → **324º** (+20)
+- **Hacia Belén Va Una Burra, Rin, Rin** (Villancicos): 699º → **679º** (+20)
+- **Sonora y Sus Ojos Negros** (Los Cadetes de Linares): 176º → **157º** (+19)
+- **Venid Fieles Todos** (Julissa): 216º → **197º** (+19)
+- **Molinos de Viento** (Mägo de Oz): 579º → **560º** (+19)
+- **Gracias (part. Grupo Codiciado)** (Grupo Firme): 587º → **568º** (+19)
+- **¿Por Qué Me Haces Llorar?** (Juan Gabriel): 73º → **55º** (+18)
+- **No Me Pidas Perdón** (Banda MS de Sergio Lizárraga): 85º → **67º** (+18)
+- **Ya No Vivo Por Vivir (part. Natalia Lafourcade)** (Juan Gabriel): 246º → **228º** (+18)
+- **El Cigarrillo** (Ana Gabriel): 276º → **258º** (+18)
+- **Una Aventura** (Banda El Recodo De Cruz Lizárraga): 588º → **570º** (+18)
+- **Escondidos** (La Adictiva): 650º → **632º** (+18)
+- **Las Medias Negras** (Hermanos Zamarron Y Sus Caporales): 142º → **125º** (+17)
+- **El Toro Encartado** (Ariel Camacho): 191º → **174º** (+17)
+- **Si Antes Te Hubiera Conocido** (KAROL G): 546º → **529º** (+17)
+- **Breathe (In The Air)** (Pink Floyd): 655º → **638º** (+17)
+- **Por Mujeres Cómo Tú** (Fuerza Regida): 657º → **640º** (+17)
+- **Querida Socia** (Jenni Rivera): 43º → **27º** (+16)
+- **All I Want For Christmas Is You** (Mariah Carey): 68º → **52º** (+16)
+- **La Gata Bajo La Lluvia** (Rocío Durcal): 186º → **170º** (+16)
+- **Clint Eastwood** (Gorillaz): 267º → **251º** (+16)
+- **Tu Falta de Querer** (Mon Laferte): 119º → **104º** (+15)
+- **Urge** (Vicente Fernández): 169º → **154º** (+15)
+- **Triste Canción** (El Tri): 545º → **530º** (+15)
+- **Abeja Reina** (Los Cardenales de Nuevo León): 895º → **880º** (+15)
+- **Flor de Capomo** (Los Cadetes de Linares): 164º → **150º** (+14)
+- **Qué Me Vas A Dar Si Vuelvo** (Grupo Firme): 352º → **338º** (+14)
+- **Santa La Noche** (Majo y Dan): 728º → **714º** (+14)
+- **Corazón (part. Grupo Firme)** (Moy Bobadilla): 46º → **33º** (+13)
+- **Inolvidable** (Jenni Rivera): 48º → **35º** (+13)
+- **El Final de Nuestra Historia** (La Arrolladora Banda El Limón De René Camacho): 152º → **139º** (+13)
+- **El Color de Tus Ojos** (Banda MS de Sergio Lizárraga): 203º → **190º** (+13)
+- **Love Yourself** (Justin Bieber): 303º → **290º** (+13)
+- **Mi Talisman (En Vivo)** (Moy Bobadilla): 360º → **347º** (+13)
+- **Mi Enemigo El Amor (part. Tito Nieves)** (Pancho Barraza): 466º → **453º** (+13)
+- **Te Quiero (acústica)** (Ricardo Arjona): 679º → **666º** (+13)
+- **Love Of My Life** (Queen): 752º → **739º** (+13)
+- **El Corrido Del Chapo** (Los Dareyes de La Sierra): 997º → **984º** (+13)
+- **Blanca Navidad** (Villancicos): 78º → **66º** (+12)
+- **Can't Help Falling In Love** (Elvis Presley): 115º → **103º** (+12)
+- **Quererte Jamás** (Bertín Y Lalo): 181º → **169º** (+12)
+- **Santa La Noche** (Villancicos): 200º → **188º** (+12)
+- **Venid y Adoremos** (Ministerio Joy): 451º → **439º** (+12)
+- **Me Sacaron Del Tenampa** (Ramón Ayala Y Sus Bravos Del Norte): 109º → **98º** (+11)
+- **Inicio Del Final** (Alfredo Olivas): 504º → **493º** (+11)
+- **Los Pastores a Belén** (Villancicos): 22º → **12º** (+10)
+- **Snowman** (Sia): 27º → **17º** (+10)
+- **Mi Burrito Sabanero** (Villancicos): 52º → **42º** (+10)
+- **El Tamborilero (El Niño Del Tambor)** (Villancicos): 12º → **3º** (+9)
+- **Para Que Regreses** (El Chapo De Sinaloa): 70º → **61º** (+9)
+- **Knockin' On Heaven's Door** (Guns N' Roses): 713º → **704º** (+9)
+- **Resenha dos Amigos 2.0 (Especial) (part. DG e Batidão Stronda)** (Resenha dos Amigos): 905º → **896º** (+9)
+- **Todo Lo Fue** (Lenin Ramírez): 42º → **34º** (+8)
+- **DEMENCIA (part. Gael Valenzuela)** (Junior H): 62º → **54º** (+8)
+- **Hasta La Raíz** (Natalia Lafourcade): 170º → **162º** (+8)
+- **El Dueño Del Palenque (part. Panter Bélico)** (Los Alegres del Barranco): 349º → **341º** (+8)
+- **Santa Lucía** (Miguel Ríos): 420º → **412º** (+8)
+- **Te Ves Fatal** (El Trono De Mexico): 915º → **907º** (+8)
+- **Que Nadie Sepa** (Los Cardenales de Nuevo León): 190º → **183º** (+7)
+- **Gimme Tha Power** (Molotov): 569º → **562º** (+7)
+- **Campana Sobre Campana** (Villancicos): 14º → **8º** (+6)
+- **Te Metiste** (Los Plebes Del Rancho de Ariel Camacho): 31º → **25º** (+6)
+- **No** (Alejandro Fernández): 84º → **78º** (+6)
+- **Las Mil y Una Noches** (Flans): 102º → **96º** (+6)
+- **Dueles** (Jesse & Joy): 280º → **274º** (+6)
+- **Careless Whisper** (George Michael): 318º → **312º** (+6)
+- **Nieves de Enero** (Chalino Sánchez): 10º → **5º** (+5)
+- **Cien Años** (Pedro Infante): 33º → **28º** (+5)
+- **El Primer Tonto** (Joan Sebastian): 100º → **95º** (+5)
+- **Madonna (part. Oscar Maydon)** (Natanael Cano): 264º → **259º** (+5)
+- **Cruzando Cerros y Arroyos (part. El Larry y La Clase)** (Carín León): 374º → **369º** (+5)
+- **El Corrido de Los Perez** (Los Cadetes de Linares): 427º → **422º** (+5)
+- **Las Águilas Andan Solas** (Beto Quintanilla): 473º → **468º** (+5)
+- **Los Peces En El Río** (Villancicos): 11º → **7º** (+4)
+- **Yo No Soy Así** (Herencia De Grandes): 95º → **91º** (+4)
+- **Mi Razón de Ser** (Banda MS de Sergio Lizárraga): 136º → **132º** (+4)
+- **Dos Vicios** (Los Cadetes de Linares): 215º → **211º** (+4)
+- **Fuerte No Soy** (Intocable): 19º → **16º** (+3)
+- **Cruz de Madera** (Ramón Ayala Y Sus Bravos Del Norte): 63º → **60º** (+3)
+- **El Viejo Del Sombrerón (part. La Morocha)** (La Sonora Dinamita): 87º → **84º** (+3)
+- **Háblame de Ti** (Banda MS de Sergio Lizárraga): 103º → **100º** (+3)
+- **Yo... El Aventurero** (Pedro Fernández): 146º → **143º** (+3)
+- **Hotel California** (Eagles): 384º → **381º** (+3)
+- **Las Tres Mujeres** (Los Cadetes de Linares): 431º → **428º** (+3)
+- **Los 5 Pesos (part. Adrian Chaparro)** (Edgardo Nuñez): 705º → **702º** (+3)
 
 ## 🚀 Novas Entradas no Top
-- Nenhuma música inédita detectada hoje.
+- **Cedi** (La Arrolladora Banda El Limón De René Camacho) - Apareceu direto na posição **505º**
+- **Querida** (Juan Gabriel) - Apareceu direto na posição **591º**
+- **Have Yourself A Merry Little Christmas** (Frank Sinatra) - Apareceu direto na posição **592º**
+- **Te Estaré Esperando** (La Arrolladora Banda El Limón De René Camacho) - Apareceu direto na posição **603º**
+- **Feliz Navidad 3** (Arcángel) - Apareceu direto na posição **648º**
+- **santa doesn't know you like i do** (Sabrina Carpenter) - Apareceu direto na posição **659º**
+- **Los Chismes** (Chalino Sánchez) - Apareceu direto na posição **738º**
+- **Last Christmas** (George Michael) - Apareceu direto na posição **752º**
+- **Corazón** (Banda Todo Terreno) - Apareceu direto na posição **789º**
+- **Mis Ojos Lloran Por Ti (part. Angel Lopez)** (Big Boy) - Apareceu direto na posição **805º**
+- **Ella y Yo (part. Don Omar)** (Aventura) - Apareceu direto na posição **807º**
+- **Hace Un Año** (Antonio Aguilar) - Apareceu direto na posição **820º**
+- **Qué Fuimos** (Banda MS de Sergio Lizárraga) - Apareceu direto na posição **823º**
+- **Mi Gran Noche** (RAPHAEL) - Apareceu direto na posição **825º**
+- **Y Todo Para Que** (Intocable) - Apareceu direto na posição **827º**
+- **Se Me Olvidó Otra Vez** (Juan Gabriel) - Apareceu direto na posição **828º**
+- **Santa Baby** (Eartha Kitt) - Apareceu direto na posição **831º**
+- **El Amor de Su Vida** (Julión Álvarez y Su Norteño Banda) - Apareceu direto na posição **833º**
+- **Mi Último Deseo** (Banda Los Recoditos) - Apareceu direto na posição **836º**
+- **O'Children** (Nick Cave) - Apareceu direto na posição **846º**
+- **El Favor De La Soledad** (Gloria Trevi) - Apareceu direto na posição **850º**
+- **Ansiedad** (Grupo Arriesgado) - Apareceu direto na posição **854º**
+- **La Magia de Conectar** (Eden Muñoz) - Apareceu direto na posição **855º**
+- **Con 60 Minutos** (Banda Pequeños Musical) - Apareceu direto na posição **857º**
+- **El Antes Y El Despues** (Horacio Palencia) - Apareceu direto na posição **864º**
+- **Dorada (Golden - versión en español)** (HUNTR/X) - Apareceu direto na posição **869º**
+- **After The Storm (feat. Bootsy Collins & Tyler, The Creator)** (Kali Uchis) - Apareceu direto na posição **871º**
+- **Somos Lo Que Somos (part. Banda MS)** (Los 2 de La S) - Apareceu direto na posição **872º**
+- **Como En Los Viejos Tiempos** (Eden Muñoz) - Apareceu direto na posição **873º**
+- **miss this christmas** (Olivia Rodrigo) - Apareceu direto na posição **881º**
+- **La Gitanilla** (Banda El Recodo De Cruz Lizárraga) - Apareceu direto na posição **884º**
+- **Un Día A La Vez** (Los Tigres Del Norte) - Apareceu direto na posição **885º**
+- **Ya Supérame** (Grupo Firme) - Apareceu direto na posição **888º**
+- **Amigos No Por Favor** (Yuridia) - Apareceu direto na posição **889º**
+- **Que Me Entierren Con La Banda** (Antonio Aguilar) - Apareceu direto na posição **890º**
+- **Piensa En Mí** (Grupo Mojado) - Apareceu direto na posição **894º**
+- **El Tóxico (part. Carin León)** (Grupo Firme) - Apareceu direto na posição **899º**
+- **I Think They Call This Love** (Elliot James Reay) - Apareceu direto na posição **900º**
+- **Almohada** (José José) - Apareceu direto na posição **903º**
+- **Fue Un Honor** (Herencia De Grandes) - Apareceu direto na posição **915º**
+- **Él Me Mintió** (Amanda Miguel) - Apareceu direto na posição **918º**
+- **Santa Baby** (Gwen Stefani) - Apareceu direto na posição **920º**
+- **Te Sone** (El Coyote Y Su Banda) - Apareceu direto na posição **922º**
+- **El Viejón** (La Adictiva) - Apareceu direto na posição **930º**
+- **Prenda Del Alma** (Adan Chalino Sanchez) - Apareceu direto na posição **933º**
+- **La Llamada de Mi Ex** (La Arrolladora Banda El Limón De René Camacho) - Apareceu direto na posição **935º**
+- **Millonario de Amor** (Sergio Vega) - Apareceu direto na posição **936º**
+- **Vamos a Darnos Tiempo** (José José) - Apareceu direto na posição **937º**
+- **Si Yo Fuera Ladron** (El Chapo De Sinaloa) - Apareceu direto na posição **938º**
+- **Abrazado de Un Poste** (Lorenzo de Monteclaro) - Apareceu direto na posição **942º**
+- **Amor y Control** (Rubén Blades) - Apareceu direto na posição **946º**
+- **Aunque No Sea Conmigo** (Julio Preciado) - Apareceu direto na posição **954º**
+- **El Sol No Regresa** (La Quinta Estación) - Apareceu direto na posição **957º**
+- **Mirala, Miralo** (Alejandra Guzmán) - Apareceu direto na posição **958º**
+- **Paloma Negra** (Jenni Rivera) - Apareceu direto na posição **959º**
+- **Te Quiero** (Hombres G) - Apareceu direto na posição **968º**
+- **La Nave Del Olvido** (José José) - Apareceu direto na posição **969º**
+- **Besos y Copas** (Chayito Valdez) - Apareceu direto na posição **974º**
+- **La Primera Cita** (Carín León) - Apareceu direto na posição **976º**
+- **Cuernito Armani** (El Komander) - Apareceu direto na posição **977º**
+- **DtMF** (Bad Bunny) - Apareceu direto na posição **979º**
+- **Amor de Tres** (Aroma) - Apareceu direto na posição **981º**
+- **Qué Me Vas a Dar** (Jenni Rivera) - Apareceu direto na posição **983º**
+- **In This Shirt** (The Irrepressibles) - Apareceu direto na posição **985º**
+- **Un Viejo Amor** (Los Cadetes de Linares) - Apareceu direto na posição **992º**
+- **La Calabaza** (La Arrolladora Banda El Limón De René Camacho) - Apareceu direto na posição **993º**
+- **Qué Onda Perdida (part. Gerardo Coronel El Jerry)** (Grupo Firme) - Apareceu direto na posição **995º**
+- **Eslabon por Eslabon** (Los Invasores de Nuevo León) - Apareceu direto na posição **998º**
+- **Me Caí de La Nube** (Cornelio Reyna) - Apareceu direto na posição **999º**
+- **Que Bonito Es Querer** (Ulices Chaidez) - Apareceu direto na posição **1000º**
