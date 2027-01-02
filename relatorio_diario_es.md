@@ -1,15 +1,600 @@
-# 📊 Relatório Letras - Hispanoamérica - 01/01/2027
+# 📊 Relatório Letras - Hispanoamérica - 02/01/2027
+
+## 🚨 🚨 EXPLOSÃO NO TOP: SUBIDAS ABSURDAS (+400 posições) 🚨 🚨
+> ### 💥 **Un Año Más** — *La Sonora de Tommy Rey*
+> 🛑 **Subida histórica!** Saltou de 694º direto para **138º** (🔼 **+556** posições)
+
+> ### 💥 **End of Beginning** — *Djo*
+> 🛑 **Subida histórica!** Saltou de 869º direto para **332º** (🔼 **+537** posições)
+
+> ### 💥 **Unwritten** — *Natasha Bedingfield*
+> 🛑 **Subida histórica!** Saltou de 957º direto para **502º** (🔼 **+455** posições)
+
+> ### 💥 **El Año Viejo** — *Tony Camargo*
+> 🛑 **Subida histórica!** Saltou de 548º direto para **98º** (🔼 **+450** posições)
 
 ## 🔥 Grandes Saltos (+200 a 400 posições)
-- Nenhuma música com grande salto nesta faixa hoje.
+- **Clocks** (Coldplay): Subiu de 900º para **501º** (🔥 +399 posições)
+- **Как дела (kak dela)** (Shluzov): Subiu de 904º para **514º** (🔥 +390 posições)
+- **Cinco Pa' Las Doce** (Nestor Zavarce): Subiu de 452º para **77º** (🔥 +375 posições)
+- **SANTAS MIGAJAS** (Leonel MTA): Subiu de 668º para **343º** (🔥 +325 posições)
+- **八方来财 (Stacks from All Sides)** (揽佬 SKAI ISYOURGOD): Subiu de 761º para **444º** (🔥 +317 posições)
+- **Como La Flor** (Selena): Subiu de 983º para **675º** (🔥 +308 posições)
+- **Él Es Santo** (Raisa Diaz): Subiu de 695º para **396º** (🔥 +299 posições)
+- **El Teléfono** (Grupo 5): Subiu de 775º para **477º** (🔥 +298 posições)
+- **That's Life** (Frank Sinatra): Subiu de 930º para **643º** (🔥 +287 posições)
+- **Mix Chelero** (Orquesta La Bella Luz): Subiu de 738º para **452º** (🔥 +286 posições)
+- **La Vida Es Un Carnaval** (Celia Cruz): Subiu de 715º para **435º** (🔥 +280 posições)
+- **Mix Palabritas** (Son Del Duke): Subiu de 749º para **470º** (🔥 +279 posições)
+- **Cuando Florezca el Chuño** (Armonía 10): Subiu de 851º para **572º** (🔥 +279 posições)
+- **Housewife** (Tate McRae): Subiu de 545º para **272º** (🔥 +273 posições)
+- **COMPA COLETO (con_el_cole) (part. Beéle)** (ARIA VEGA): Subiu de 449º para **180º** (🔥 +269 posições)
+- **Mix Quiero Ser Feliz (Tu Ausencia / Quiero Ser Feliz)** (Orquesta La Bella Luz): Subiu de 939º para **670º** (🔥 +269 posições)
+- **Como Tu Mujer** (Rocío Durcal): Subiu de 978º para **715º** (🔥 +263 posições)
+- **Camino Al Cielo Yo Voy** (Puerto Seguro): Subiu de 607º para **346º** (🔥 +261 posições)
+- **La Mesa** (Mario Rivera III): Subiu de 739º para **478º** (🔥 +261 posições)
+- **No Puedo Parar de Alabarte** (Erick Porta): Subiu de 892º para **631º** (🔥 +261 posições)
+- **Super Trouper** (ABBA): Subiu de 877º para **622º** (🔥 +255 posições)
+- **A Sky Full Of Stars** (Coldplay): Subiu de 379º para **132º** (🔥 +247 posições)
+- **En El Monte Calvario** (Tercer Cielo): Subiu de 820º para **575º** (🔥 +245 posições)
+- **A Dios Sea La Gloria** (Danny Berrios): Subiu de 691º para **448º** (🔥 +243 posições)
+- **Heme Aquí** (Iglesia de Cristo Ebenezer Honduras): Subiu de 955º para **712º** (🔥 +243 posições)
+- **Dios no se ha Detenido** (Cristal Santos): Subiu de 982º para **741º** (🔥 +241 posições)
+- **La Bondad de Dios (part. Ileia Sharaé)** (Church of the City): Subiu de 481º para **247º** (🔥 +234 posições)
+- **The Nights** (Avicii): Subiu de 438º para **205º** (🔥 +233 posições)
+- **Me Gozaré** (Billy Bunster): Subiu de 801º para **569º** (🔥 +232 posições)
+- **Don't Stop Believin'** (Journey): Subiu de 712º para **481º** (🔥 +231 posições)
+- **La Viuda Millonaria** (Santiago Rojas): Subiu de 763º para **532º** (🔥 +231 posições)
+- **Ya Se Oye El Shofar** (Billy Bunster): Subiu de 966º para **736º** (🔥 +230 posições)
+- **Jehová Gibbor** (Iglesia de Cristo Ebenezer Honduras): Subiu de 721º para **500º** (🔥 +221 posições)
+- **Boom Clap** (Charli xcx): Subiu de 779º para **559º** (🔥 +220 posições)
+- **Te compro tu novia** (Ramon Orlando): Subiu de 848º para **629º** (🔥 +219 posições)
+- **La Cheyenne** (El de Las R's): Subiu de 962º para **745º** (🔥 +217 posições)
+- **Desierto En Paraiso** (Hanna Ponce): Subiu de 817º para **601º** (🔥 +216 posições)
+- **Unstoppable** (Sia): Subiu de 771º para **557º** (🔥 +214 posições)
+- **Cruz de Madera** (Ramón Ayala Y Sus Bravos Del Norte): Subiu de 796º para **583º** (🔥 +213 posições)
+- **Mijo** (Erick TQ): Subiu de 319º para **109º** (🔥 +210 posições)
+- **Imagine** (John Lennon): Subiu de 752º para **543º** (🔥 +209 posições)
+- **Los Muros Caerán** (Miel San Marcos): Subiu de 961º para **756º** (🔥 +205 posições)
+- **Fuego** (Billy Bunster): Subiu de 540º para **336º** (🔥 +204 posições)
+- **Te Necesito** (Grace Rodríguez): Subiu de 944º para **740º** (🔥 +204 posições)
+- **BAILE INoLVIDABLE** (Bad Bunny): Subiu de 573º para **370º** (🔥 +203 posições)
+- **La Loba** (Miriam Cruz): Subiu de 619º para **418º** (🔥 +201 posições)
 
 ## 📈 Subidas Significativas (100 a 200 posições)
-- Nenhuma subida nesta faixa hoje.
+- **Danza Kuduro (part. Lucenzo)** (Don Omar): Subiu de 676º para **476º** (📈 +200 posições)
+- **David David Danzaba** (Tony Pérez): Subiu de 914º para **714º** (📈 +200 posições)
+- **Más Allá Del Horizonte** (Virginia Brito): Subiu de 934º para **734º** (📈 +200 posições)
+- **Try** (P!nk): Subiu de 985º para **785º** (📈 +200 posições)
+- **Que Ruja El León** (Gabriela Ríos): Subiu de 865º para **667º** (📈 +198 posições)
+- **El Señor Es Mi Rey (part. Tony Perez)** (Miel San Marcos): Subiu de 650º para **453º** (📈 +197 posições)
+- **Que Se Llene Tu Casa** (Ingrid Rosario): Subiu de 613º para **421º** (📈 +192 posições)
+- **All About Ethel** (Lana Del Rey): Subiu de 426º para **240º** (📈 +186 posições)
+- **Viva La Vida** (Coldplay): Subiu de 242º para **59º** (📈 +183 posições)
+- **Así No Te Amará Jamás** (Amanda Miguel): Subiu de 570º para **387º** (📈 +183 posições)
+- **Creo En Ti** (Canciones Religiosas): Subiu de 802º para **619º** (📈 +183 posições)
+- **I Like It (feat. Bad Bunny & J Balvin)** (Cardi B): Subiu de 839º para **656º** (📈 +183 posições)
+- **Who You Share It With** (Layup): Subiu de 925º para **744º** (📈 +181 posições)
+- **El Cigarrillo** (Ana Gabriel): Subiu de 404º para **225º** (📈 +179 posições)
+- **Innerbloom** (RÜFÜS DU SOL): Subiu de 547º para **368º** (📈 +179 posições)
+- **El Poder de Tu Amor** (Ingrid Rosario): Subiu de 628º para **450º** (📈 +178 posições)
+- **Beauty And a Beat (feat. Nicki Minaj)** (Justin Bieber): Subiu de 684º para **507º** (📈 +177 posições)
+- **Angel Of My Dreams** (JADE): Subiu de 883º para **708º** (📈 +175 posições)
+- **Me Viene a Buscar** (Horeb Collective): Subiu de 549º para **378º** (📈 +171 posições)
+- **SIETE** (Clave Especial): Subiu de 187º para **17º** (📈 +170 posições)
+- **kink (anything)** (Doja Cat): Subiu de 295º para **128º** (📈 +167 posições)
+- **Libre Soy (part. Alex Campos)** (Barak): Subiu de 843º para **677º** (📈 +166 posições)
+- **Avívame** (New Wine): Subiu de 769º para **604º** (📈 +165 posições)
+- **Thunder** (Imagine Dragons): Subiu de 391º para **228º** (📈 +163 posições)
+- **Losing My Religion** (R.E.M.): Subiu de 943º para **780º** (📈 +163 posições)
+- **No Hay Otro Nombre** (Hillsong Worship): Subiu de 708º para **547º** (📈 +161 posições)
+- **La Voz de Mi Amado** (Iglesia de Cristo Ebenezer Honduras): Subiu de 401º para **242º** (📈 +159 posições)
+- **Si Tu Presencia Conmigo No Va** (Oasis Ministry): Subiu de 590º para **431º** (📈 +159 posições)
+- **Aventurero** (Yeison Jimenez): Subiu de 510º para **352º** (📈 +158 posições)
+- **La Tierra Canta** (Barak): Subiu de 919º para **763º** (📈 +156 posições)
+- **Wake Me Up (feat. Aloe Blacc)** (Avicii): Subiu de 888º para **735º** (📈 +153 posições)
+- **Como Dijiste** (Christine D'Clario): Subiu de 792º para **640º** (📈 +152 posições)
+- **Dos Botellas de Mezcal** (Valentín Elizalde): Subiu de 556º para **407º** (📈 +149 posições)
+- **We Are The People** (Empire Of The Sun): Subiu de 690º para **541º** (📈 +149 posições)
+- **Que Se Abra El Cielo (part. Marcos Brunet)** (Christine D'Clario): Subiu de 578º para **430º** (📈 +148 posições)
+- **Libre** (Juan Carlos Alvarado): Subiu de 654º para **508º** (📈 +146 posições)
+- **Levántate Señor** (Marcos Witt): Subiu de 664º para **519º** (📈 +145 posições)
+- **Marlboro Rojo** (Fuerza Regida): Subiu de 832º para **687º** (📈 +145 posições)
+- **Te Daré Lo Mejor** (Jesús Adrián Romero): Subiu de 677º para **534º** (📈 +143 posições)
+- **Como En El Cielo** (Elevation Worship): Subiu de 507º para **367º** (📈 +140 posições)
+- **Eres Señor Vencedor** (Juan Carlos Alvarado): Subiu de 928º para **788º** (📈 +140 posições)
+- **Levántate Señor** (Miel San Marcos): Subiu de 646º para **509º** (📈 +137 posições)
+- **El Gran Varón** (Willie Colón): Subiu de 671º para **535º** (📈 +136 posições)
+- **Quererte Jamás** (Bertín Y Lalo): Subiu de 889º para **755º** (📈 +134 posições)
+- **Ven Espíritu Santo** (Barak): Subiu de 530º para **397º** (📈 +133 posições)
+- **Lo Grande Que Es Perdonar (part. Gilberto Santa Rosa)** (Vico C): Subiu de 917º para **784º** (📈 +133 posições)
+- **El Nombre de Jesús** (Elevation Worship): Subiu de 480º para **348º** (📈 +132 posições)
+- **Cypher 4** (BTS): Subiu de 655º para **523º** (📈 +132 posições)
+- **Believe** (Cher): Subiu de 768º para **637º** (📈 +131 posições)
+- **MESÍAS** (Averly Morillo): Subiu de 986º para **855º** (📈 +131 posições)
+- **Chop Suey!** (System Of A Down): Subiu de 936º para **806º** (📈 +130 posições)
+- **Fidelidad / Grande Es Tu Fidelidad** (Christine D'Clario): Subiu de 337º para **208º** (📈 +129 posições)
+- **Yo Llegaré** (Impacto Uncion Y Poder): Subiu de 681º para **552º** (📈 +129 posições)
+- **Tarde Lo Conocí** (Patricia Teherán): Subiu de 648º para **520º** (📈 +128 posições)
+- **Mix Tu Ausencia (A Través Del Vaso / Tu Ausencia / El Amor Se Pesa)** (Son Del Duke): Subiu de 471º para **344º** (📈 +127 posições)
+- **Frou-frou Foxes In Midsummer Fires** (Cocteau Twins): Subiu de 697º para **570º** (📈 +127 posições)
+- **Somewhere Over The Rainbow** (Israel Kamakawiwo'ole): Subiu de 873º para **746º** (📈 +127 posições)
+- **VUELVE A ARDER** (Coral La Luz): Subiu de 920º para **793º** (📈 +127 posições)
+- **El Poderoso de Israel** (Juan Carlos Alvarado): Subiu de 273º para **148º** (📈 +125 posições)
+- **Nadie Puede Detenerle (En Vivo)** (Grace Rodríguez): Subiu de 558º para **434º** (📈 +124 posições)
+- **SUPERESTRELLA** (Aitana): Subiu de 797º para **673º** (📈 +124 posições)
+- **Little Moments** (Nerin): Subiu de 335º para **212º** (📈 +123 posições)
+- **Fiesta** (Miel San Marcos): Subiu de 371º para **248º** (📈 +123 posições)
+- **Back In Black** (AC/DC): Subiu de 506º para **384º** (📈 +122 posições)
+- **A Esa** (Pimpinela): Subiu de 786º para **664º** (📈 +122 posições)
+- **Tu Mirada** (Marcos Witt): Subiu de 576º para **455º** (📈 +121 posições)
+- **El Sol No Regresa** (La Quinta Estación): Subiu de 937º para **816º** (📈 +121 posições)
+- **On Melancholy Hill** (Gorillaz): Subiu de 887º para **768º** (📈 +119 posições)
+- **La Gran Señora** (Jenni Rivera): Subiu de 529º para **412º** (📈 +117 posições)
+- **Dios El Más Grande** (Juan Carlos Alvarado): Subiu de 443º para **327º** (📈 +116 posições)
+- **Cantare Al Señor Por Siempre** (Juan Carlos Alvarado): Subiu de 509º para **393º** (📈 +116 posições)
+- **Dios Incomparable** (Marco Barrientos): Subiu de 868º para **752º** (📈 +116 posições)
+- **KOKO** (Omar Courtz): Subiu de 945º para **830º** (📈 +115 posições)
+- **God's Plan** (Drake): Subiu de 515º para **402º** (📈 +113 posições)
+- **En El Nombre de Jesús** (Ingrid Rosario): Subiu de 357º para **245º** (📈 +112 posições)
+- **Night Changes** (One Direction): Subiu de 408º para **296º** (📈 +112 posições)
+- **In My Life** (The Beatles): Subiu de 422º para **310º** (📈 +112 posições)
+- **Hacer El Amor Con Otro** (Alejandra Guzmán): Subiu de 854º para **743º** (📈 +111 posições)
+- **La Bendición - Latinoamérica (The Blessing)** (Canciones Religiosas): Subiu de 233º para **123º** (📈 +110 posições)
+- **Las Mil y Una Noches** (Flans): Subiu de 593º para **483º** (📈 +110 posições)
+- **Hablemos** (Ariel Camacho): Subiu de 885º para **775º** (📈 +110 posições)
+- **Memories** (Maroon 5): Subiu de 464º para **355º** (📈 +109 posições)
+- **God Is Good** (Deborah Lukalu): Subiu de 642º para **533º** (📈 +109 posições)
+- **El Cantante** (Héctor Lavoe): Subiu de 836º para **727º** (📈 +109 posições)
+- **Cico Buff** (Cocteau Twins): Subiu de 847º para **738º** (📈 +109 posições)
+- **El Mochomo** (Los Canelos de Durango): Subiu de 362º para **254º** (📈 +108 posições)
+- **Señor Eres Fiel** (Coalo Zamorano): Subiu de 411º para **303º** (📈 +108 posições)
+- **Ai Se Eu Te Pego** (Michel Teló): Subiu de 582º para **474º** (📈 +108 posições)
+- **De Música Ligera** (Soda Stereo): Subiu de 744º para **636º** (📈 +108 posições)
+- **Solo Dejenme Adorarle** (Henry Ulloa): Subiu de 476º para **369º** (📈 +107 posições)
+- **Ma Chérie ~愛しい君へ~ (ma chérie ~ itoshii kimi e~)** (Malice Mizer): Subiu de 597º para **490º** (📈 +107 posições)
+- **Gratitud + Gracias (part. Rich Harding, Stefy Espinosa y Lorena Castellanos)** (Generación 12): Subiu de 688º para **581º** (📈 +107 posições)
+- **Le Llaman Guerrero (Popurrí Completo)** (Juan Carlos Alvarado): Subiu de 393º para **287º** (📈 +106 posições)
+- **Alaba (part. Intimidad Worship)** (Evan Craft): Subiu de 538º para **432º** (📈 +106 posições)
+- **Granito de Mostaza** (Canciones Religiosas): Subiu de 622º para **516º** (📈 +106 posições)
+- **Cuando Llora Mi Guitarra** (Julio Jaramillo): Subiu de 901º para **795º** (📈 +106 posições)
+- **Fiesta En El Desierto (La La La)** (Montesanto): Subiu de 217º para **113º** (📈 +104 posições)
+- **Escalando Peldaños / Grandes y Maravillosas (medley)** (Vida Real Worship): Subiu de 384º para **280º** (📈 +104 posições)
+- **Program (feat. Sauce)** (Blueface): Subiu de 617º para **513º** (📈 +104 posições)
+- **Porque te amo** (Nino Segarra): Subiu de 989º para **885º** (📈 +104 posições)
+- **Into the Sun** (BTS): Subiu de 256º para **153º** (📈 +103 posições)
+- **Mi Gran Noche** (RAPHAEL): Subiu de 824º para **721º** (📈 +103 posições)
+- **Sopa de Caracol** (Banda Blanca): Subiu de 354º para **252º** (📈 +102 posições)
+- **Colgando En Tus Manos (part. Marta Sánchez)** (Carlos Baute): Subiu de 726º para **625º** (📈 +101 posições)
+- **Dios ha sido bueno** (Marcos Witt): Subiu de 155º para **55º** (📈 +100 posições)
+- **Niña Bonita** (Binomio de Oro de América): Subiu de 625º para **525º** (📈 +100 posições)
+- **La Mentada Contestada** (Jenni Rivera): Subiu de 758º para **658º** (📈 +100 posições)
+- **Me Ilusioné** (Binomio de Oro de América): Subiu de 909º para **809º** (📈 +100 posições)
 
 ## 🌱 Pequenas Subidas (Abaixo de 100 posições)
 > Omitindo oscilações menores ou iguais a 2 posições.
 
-- Sem oscilações relevantes para cima hoje.
+- **Just Like Heaven** (The Cure): 800º → **701º** (+99)
+- **Rata de Dos Patas** (Paquita La Del Barrio): 442º → **345º** (+97)
+- **Ayer y Hoy (part. Jean Carlos Centeno)** (La Combinación Vallenata): 750º → **653º** (+97)
+- **Mix Te Sueño** (Corazón Serrano): 703º → **607º** (+96)
+- **Agradecimiento** (Johana Galdamez): 177º → **83º** (+94)
+- **Aleluya** (Grupo Inspiracion): 858º → **764º** (+94)
+- **Quiero Llenar Tu Trono de Alabanza** (Grupo Inspiracion): 410º → **317º** (+93)
+- **Has Cambiado Mi Lamento** (Marcos Witt): 615º → **522º** (+93)
+- **Training Season** (Dua Lipa): 209º → **117º** (+92)
+- **Remolineando** (Fernel Monroy): 221º → **130º** (+91)
+- **Cambiaré Mis Tristezas** (Israel Houghton): 465º → **374º** (+91)
+- **Amado de Mi Alma** (Alex Márquez): 234º → **144º** (+90)
+- **Bueno Es Dios, Grita Canta Danza, Yo Tengo Gozo (En Vivo) (medley)** (CCINT MUSIC): 276º → **187º** (+89)
+- **Olvídala** (Binomio de Oro de América): 397º → **308º** (+89)
+- **Voy A Perder La compostura** (Billy Bunster): 239º → **151º** (+88)
+- **Devuélveme a Mi Chica** (Hombres G): 317º → **229º** (+88)
+- **Te Alabaré Mi Buen Jesús** (Danilo Montero): 473º → **385º** (+88)
+- **Adiós Amor** (Christian Nodal): 938º → **850º** (+88)
+- **Por Que Te Vas De Mí** (Valentín Elizalde): 458º → **371º** (+87)
+- **Mix Poco Yo: Sé Que Te Amo / Tu Traición / Otra Ocupa Mi Lugar / Te He Prometido** (Corazón Serrano): 543º → **456º** (+87)
+- **Levanto Mis Manos** (Samuel Hernandez): 806º → **719º** (+87)
+- **Te Estoy Correteando (part. LATIN MAFIA)** (Fred again..): 327º → **241º** (+86)
+- **Alaba** (Elevation Worship): 361º → **275º** (+86)
+- **Me Bebí Tu Recuerdo** (Galy Galiano): 462º → **376º** (+86)
+- **Cuando Muere Una Dama** (Jenni Rivera): 561º → **475º** (+86)
+- **De Gloria En Gloria** (Marco Barrientos): 736º → **650º** (+86)
+- **Yo Navegaré** (Dahaira): 972º → **886º** (+86)
+- **Tumbas A Jardines (part. Brandon Lake)** (Elevation Worship): 544º → **459º** (+85)
+- **El Perfume** (Caribeños de Guadalupe): 433º → **349º** (+84)
+- **Amores Como El Nuestro** (Jerry Rivera): 450º → **366º** (+84)
+- **Flowers** (MILEY): 670º → **586º** (+84)
+- **Body to Body** (BTS): 940º → **856º** (+84)
+- **El Perfume** (Son Del Duke): 396º → **313º** (+83)
+- **Eres** (Café Tacvba): 809º → **726º** (+83)
+- **Down Under** (Men At Work): 553º → **471º** (+82)
+- **Whatever Will Be, Will Be (Que Sera, Sera)** (Pixies): 672º → **590º** (+82)
+- **Like Animals** (BTS): 929º → **847º** (+82)
+- **Ella Te Las Va a Pegar** (Jon Z): 974º → **893º** (+81)
+- **Quiero Que Seas Mi Estrella** (Binomio de Oro de América): 478º → **398º** (+80)
+- **Si Una Vez** (Selena): 765º → **686º** (+79)
+- **stupid song** (Olivia Rodrigo): 922º → **843º** (+79)
+- **Qué Agonía (part. Ángela Aguilar)** (Yuridia): 394º → **316º** (+78)
+- **Take On Me** (a-ha): 416º → **338º** (+78)
+- **Esta Cayendo** (José Luis Reyes): 794º → **716º** (+78)
+- **Cuán Grande Es Dios** (En Espiritu Y En Verdad): 232º → **156º** (+76)
+- **La Bendición (The Blessing)** (Elevation Worship): 129º → **54º** (+75)
+- **thank u, next** (Ariana Grande): 605º → **530º** (+75)
+- **Fix You** (Coldplay): 190º → **116º** (+74)
+- **Danzando (part. Christine D'Clario, Travy Joe y Daniel Calveti)** (Gateway Worship Español): 207º → **133º** (+74)
+- **DtMF** (Bad Bunny): 270º → **196º** (+74)
+- **You're Still The One** (Shania Twain): 460º → **386º** (+74)
+- **Touch You** (Yarichin Bitch Club): 638º → **564º** (+74)
+- **Lamento Boliviano** (Los Enanitos Verdes): 709º → **635º** (+74)
+- **Highway To Hell** (AC/DC): 757º → **684º** (+73)
+- **Lo Harás Otra Vez** (Elevation Worship): 227º → **155º** (+72)
+- **Si Antes Te Hubiera Conocido** (KAROL G): 237º → **165º** (+72)
+- **7 rings** (Ariana Grande): 332º → **260º** (+72)
+- **Lo Único Que Quiero (part. Marco Barrientos)** (Marcela Gandara): 552º → **480º** (+72)
+- **Jesús En El Centro** (Israel & New Breed): 559º → **488º** (+71)
+- **A Mi Manera** (Vicente Fernández): 910º → **839º** (+71)
+- **El Hijo Desobediente** (Antonio Aguilar): 212º → **142º** (+70)
+- **The Climb** (MILEY): 205º → **136º** (+69)
+- **Estos Celos** (Vicente Fernández): 459º → **390º** (+69)
+- **Idilio** (Willie Colón): 427º → **359º** (+68)
+- **Livin' On a Prayer** (Bon Jovi): 653º → **585º** (+68)
+- **Que Vuelva Lo Santo Al Altar (part. Montesanto)** (Grupo Grace): 388º → **321º** (+67)
+- **Estar Contigo** (Job Gonzalez): 730º → **663º** (+67)
+- **The Fate of Ophelia** (Taylor Swift): 477º → **411º** (+66)
+- **Hermoso Momento (Sesión Acústica)** (Kairo Worship): 466º → **401º** (+65)
+- **Bendito Jesus** (Danilo Montero): 713º → **648º** (+65)
+- **Qué Locura Enamorarme de Ti** (Eddie Santiago): 980º → **915º** (+65)
+- **DIGNO DE ADORAR (part. Waleska Morales)** (Miel San Marcos): 223º → **159º** (+64)
+- **Haz Un Milagro En Mí** (Jonathan Giménez): 657º → **593º** (+64)
+- **Here Comes The Sun** (The Beatles): 696º → **632º** (+64)
+- **Grande y Fuerte** (Miel San Marcos): 274º → **211º** (+63)
+- **El Rey** (Vicente Fernández): 413º → **350º** (+63)
+- **Sola Con Mi Soledad** (Marisela): 855º → **794º** (+61)
+- **QUE LOUCURA (part. CACAU CHUU) [explícita]** (DJ EXE): 245º → **185º** (+60)
+- **Mujeres** (Ricardo Arjona): 987º → **927º** (+60)
+- **Fiel** (Majo y Dan): 412º → **353º** (+59)
+- **As It Was** (Harry Styles): 525º → **466º** (+59)
+- **Así Como David Danzaba** (Iglesia de Cristo Ebenezer Honduras): 163º → **106º** (+57)
+- **Te Doy Gloria** (En Espiritu Y En Verdad): 352º → **295º** (+57)
+- **I'm Still Standing** (Elton John): 356º → **299º** (+57)
+- **Riptide** (Vance Joy): 754º → **697º** (+57)
+- **Hosanna** (Marco Barrientos): 286º → **230º** (+56)
+- **Yo Me Rindo a Él** (Jesús Adrián Romero): 329º → **274º** (+55)
+- **Rosas** (La Oreja de Van Gogh): 805º → **750º** (+55)
+- **November Rain** (Guns N' Roses): 575º → **521º** (+54)
+- **El Che Y Los Rolling Stones** (Los Rancheros): 906º → **852º** (+54)
+- **Agnus Dei** (Marco Barrientos): 343º → **290º** (+53)
+- **Diamonds** (Rihanna): 651º → **598º** (+53)
+- **carita linda ;)** (Alleh (VE)): 600º → **548º** (+52)
+- **Eye In The Sky** (The Alan Parsons Project): 872º → **820º** (+52)
+- **Propuesta Indecente** (Romeo Santos): 837º → **786º** (+51)
+- **Thriller** (Michael Jackson): 932º → **881º** (+51)
+- **Tus Cuerdas de Amor (part. Lowsan Melgar)** (Julio Melgar): 263º → **213º** (+50)
+- **Uptown Funk (feat. Mark Ronson)** (Bruno Mars): 596º → **546º** (+50)
+- **Revelación (Digno Es El Cordero Santo) (part. Kari Jobe)** (Danilo Montero): 610º → **560º** (+50)
+- **La Isla Bonita** (Madonna): 881º → **831º** (+50)
+- **Paramar** (Los Prisioneros): 942º → **892º** (+50)
+- **Blue & Grey** (BTS): 298º → **249º** (+49)
+- **Runaway (feat. Pusha T)** (Kanye West): 861º → **812º** (+49)
+- **Será Llena La Tierra** (Marco Barrientos): 251º → **203º** (+48)
+- **El Fuego Que Me Quema / A Dónde Iré** (Neway Music): 383º → **335º** (+48)
+- **Dichavate (part. Rey Tony, Dj Honda y Helabusador) [explícita]** (Ya Ice Dilan): 467º → **419º** (+48)
+- **Mix Hechicero** (Son Del Duke): 144º → **97º** (+47)
+- **My Song** (イルカの夢でさようなら (iruka no yumede sayonara)): 213º → **166º** (+47)
+- **Yo... El Aventurero** (Pedro Fernández): 303º → **256º** (+47)
+- **Enjoy The Silence** (Depeche Mode): 325º → **278º** (+47)
+- **Un Millón de Primaveras** (Vicente Fernández): 366º → **319º** (+47)
+- **Piano Man** (Billy Joel): 665º → **618º** (+47)
+- **En Algún Lugar** (Duncan Dhu): 850º → **803º** (+47)
+- **Yahweh Se Manifestará** (Oasis Ministry): 200º → **154º** (+46)
+- **Somebody To Love** (Queen): 645º → **599º** (+46)
+- **Dreams** (The Cranberries): 91º → **46º** (+45)
+- **Deseándote** (Frankie Ruiz): 557º → **512º** (+45)
+- **¿Y Como Es Él?** (José Luis Perales): 603º → **558º** (+45)
+- **Gehra Hua (feat. Armaan Khan)** (Arijit Singh): 741º → **696º** (+45)
+- **Hey Jude** (The Beatles): 949º → **904º** (+45)
+- **Puerto Montt** (Los Iracundos): 344º → **300º** (+44)
+- **Atlantis** (Seafret): 588º → **545º** (+43)
+- **Flower In A Hurricane (feat. Tame Impala, SZA & King Gizzard & the Lizard Wizard)** (Justice): 623º → **580º** (+43)
+- **Yo Quiero Más de Ti** (Jaime Murrell): 705º → **662º** (+43)
+- **Tu Fidelidad** (Marcos Witt): 131º → **89º** (+42)
+- **Quien Más (part. Waleska Morales y Miel San Marcos)** (Gateway Worship Español): 181º → **139º** (+42)
+- **Bohemian Rhapsody** (Queen): 220º → **178º** (+42)
+- **Secreto de Amor** (Joan Sebastian): 370º → **328º** (+42)
+- **No Voy A Llorar** (Orquesta La Bella Luz): 489º → **447º** (+42)
+- **It's Me** (ILLIT): 856º → **814º** (+42)
+- **Te Bote (remix) (part. Casper, Darell, Nicky Jam, Bad Bunny y Ozuna)** (Nio García): 952º → **910º** (+42)
+- **真夜中のドア (Stay With Me)** (Miki Matsubara): 346º → **305º** (+41)
+- **With Or Without You** (U2): 348º → **307º** (+41)
+- **Canta Al Señor** (Ingrid Rosario): 406º → **365º** (+41)
+- **Mr. Brightside** (The Killers): 568º → **528º** (+40)
+- **Es Él (part. Marcos Brunet)** (Felipe S. Santos): 158º → **119º** (+39)
+- **Quítame Ese Hombre** (Pilar Montenegro): 243º → **204º** (+39)
+- **Mujeres Divinas** (Vicente Fernández): 257º → **218º** (+39)
+- **Ebrio De Amor** (Valentín Elizalde): 456º → **417º** (+39)
+- **I Have Nothing** (Whitney Houston): 727º → **688º** (+39)
+- **Aladdín - Un Mundo Ideal** (Disney): 746º → **707º** (+39)
+- **Dream On** (Aerosmith): 951º → **912º** (+39)
+- **Cosas Del Amor (part. Vikki Carr)** (Ana Gabriel): 146º → **108º** (+38)
+- **Querida** (Juan Gabriel): 252º → **214º** (+38)
+- **Candy** (Plan B): 451º → **413º** (+38)
+- **Amor Eterno** (Rocío Durcal): 662º → **624º** (+38)
+- **SHAKIRA (BZRP Music Sessions #53/66)** (Bizarrap): 755º → **717º** (+38)
+- **Dios Está Aqui** (Cindy Barrera): 821º → **783º** (+38)
+- **Si Tu Amor No Vuelve** (Binomio de Oro de América): 555º → **518º** (+37)
+- **Gangsta's Paradise** (Coolio): 689º → **652º** (+37)
+- **Bondadoso Dios** (Barak): 64º → **29º** (+35)
+- **En Totalidad a Ti** (Vino Nuevo): 304º → **269º** (+35)
+- **Ya No Soy Esclavo (part. Aliento y Yvonne Muñoz)** (Julio Melgar): 418º → **383º** (+35)
+- **Un Beso y Una Flor** (Nino Bravo): 716º → **681º** (+35)
+- **Himno de Victoria** (Danny Berrios): 81º → **47º** (+34)
+- **Ordinary** (Alex Warren): 145º → **111º** (+34)
+- **Ella y Yo (part. Don Omar)** (Aventura): 179º → **145º** (+34)
+- **Nuestro Juramento** (Julio Jaramillo): 647º → **613º** (+34)
+- **Forever Young** (Alphaville): 134º → **101º** (+33)
+- **Beautiful Things** (Benson Boone): 421º → **388º** (+33)
+- **Dark Feminine Energy** (miss rany): 436º → **403º** (+33)
+- **Porque Él Vive** (Elias Júnior): 766º → **733º** (+33)
+- **Eres Todo Poderoso** (Danilo Montero): 195º → **163º** (+32)
+- **Chiquitita (Spanish Version)** (ABBA): 268º → **236º** (+32)
+- **Mi Talismán** (Ana Gabriel): 414º → **382º** (+32)
+- **Una Aventura** (Banda El Recodo De Cruz Lizárraga): 206º → **175º** (+31)
+- **Al Que Esta Sentado En El Trono (part. Lucas Conslie)** (Marcos Brunet): 264º → **233º** (+31)
+- **Bueno Es Alabarte** (Danilo Montero): 284º → **253º** (+31)
+- **Te Metiste** (Los Plebes Del Rancho de Ariel Camacho): 314º → **283º** (+31)
+- **Dame de Beber** (Marco Barrientos): 735º → **704º** (+31)
+- **Sweet Dreams (Are Made Of This)** (Eurythmics): 818º → **787º** (+31)
+- **The Winner Takes It All** (ABBA): 87º → **57º** (+30)
+- **La Casa de Dios** (Danilo Montero): 103º → **73º** (+30)
+- **Inexplicable** (Denicher Pol): 114º → **84º** (+30)
+- **Exáltate** (Marcos Witt): 595º → **565º** (+30)
+- **MIC Drop** (BTS): 897º → **867º** (+30)
+- **Bachata Rosa** (Juan Luis Guerra 4.40): 494º → **465º** (+29)
+- **Necesito Un Encuentro** (New Wine): 981º → **952º** (+29)
+- **Digno (part. Yvonne Muñoz y Marco Barrientos)** (Marcos Brunet): 199º → **171º** (+28)
+- **Don't Look Back In Anger** (Oasis): 490º → **462º** (+28)
+- **Loco (Tu Forma de Ser)** (Los Auténticos Decadentes): 519º → **491º** (+28)
+- **Ángel** (Elefante): 565º → **537º** (+28)
+- **Dancing Queen** (ABBA): 76º → **49º** (+27)
+- **BIRDS OF A FEATHER** (Billie Eilish): 345º → **318º** (+27)
+- **Amor Imposible** (Tommy Olivencia): 447º → **420º** (+27)
+- **Ven, Es Hora de Adorarle** (Marco Barrientos): 513º → **486º** (+27)
+- **Beat It** (Michael Jackson): 514º → **487º** (+27)
+- **In The End** (Linkin Park): 524º → **497º** (+27)
+- **Volveré** (Amor Paisano): 840º → **813º** (+27)
+- **Yo No Soy El Mismo** (Alex Márquez): 59º → **33º** (+26)
+- **Girls Just Want To Have Fun** (Cyndi Lauper): 250º → **224º** (+26)
+- **Hermoso Nombre** (Hillsong en Español): 283º → **257º** (+26)
+- **Abrázame Muy Fuerte** (Juan Gabriel): 541º → **515º** (+26)
+- **Mujer Amante** (Rata Blanca): 863º → **837º** (+26)
+- **Criminal** (Britney Spears): 995º → **969º** (+26)
+- **Gracias** (Marcos Witt): 40º → **15º** (+25)
+- **Hay Libertad** (Art Aguilera): 93º → **68º** (+25)
+- **Cuando Le Adoras** (Sasha Rodriguez y Raymond Rodriguez): 776º → **751º** (+25)
+- **El Taxi (part. Osmani Garcia, Sensato y Dayami La Musa)** (Pitbull): 991º → **966º** (+25)
+- **Vienna** (Billy Joel): 77º → **53º** (+24)
+- **Cristo Jesús Eres Mi Plenitud (Si Te Tengo a Ti)** (Marcos Brunet): 119º → **95º** (+24)
+- **Historia de Taxi** (Ricardo Arjona): 194º → **170º** (+24)
+- **Océanos (Donde Mis Pies Pueden Fallar)** (Hillsong UNITED): 289º → **265º** (+24)
+- **Fuga** (Jay Wheeler): 487º → **463º** (+24)
+- **Pornosotros** (Wampi): 560º → **536º** (+24)
+- **Mil Horas** (Andrés Calamaro): 620º → **596º** (+24)
+- **Way Maker (Versión En Español)** (Priscilla & Luis Bueno): 94º → **71º** (+23)
+- **Glorioso Día** (Passion): 262º → **239º** (+23)
+- **Dernière Danse** (Indila): 364º → **341º** (+23)
+- **Me Gustas** (Joan Sebastian): 461º → **438º** (+23)
+- **Háblame Papá** (Mayo Music): 517º → **494º** (+23)
+- **Creo En Ti** (Julio Melgar): 100º → **78º** (+22)
+- **Renuévame** (Marcos Witt): 110º → **88º** (+22)
+- **Demons** (Imagine Dragons): 306º → **284º** (+22)
+- **Your Love** (The Outfield): 326º → **304º** (+22)
+- **Ven Devórame Otra Vez** (Lalo Rodríguez): 333º → **311º** (+22)
+- **Beretta (De Los Cerros La Escuela)** (El de Las R's): 432º → **410º** (+22)
+- **Time** (Pink Floyd): 112º → **91º** (+21)
+- **Si tú no vuelves** (Miguel Bosé): 649º → **628º** (+21)
+- **Él Es El Rey** (Danilo Montero): 732º → **711º** (+21)
+- **Y Que Pasó** (Orquesta La Bella Luz): 82º → **62º** (+20)
+- **Un Destello de Tu Gloria** (Jesús Adrián Romero): 102º → **82º** (+20)
+- **Sarà Perché Ti Amo** (Ricchi e Poveri): 196º → **176º** (+20)
+- **Un Osito Dormilón** (Binomio de Oro de América): 208º → **188º** (+20)
+- **Limón y Sal** (Julieta Venegas): 219º → **199º** (+20)
+- **Sugar** (Maroon 5): 964º → **944º** (+20)
+- **Así Fue** (Juan Gabriel): 156º → **137º** (+19)
+- **Mi Historia Entre Tus Dedos** (Gianluca Grignani): 278º → **259º** (+19)
+- **Choosin' Texas** (Ella Langley): 290º → **271º** (+19)
+- **NORMAL [explicit version]** (BTS): 585º → **566º** (+19)
+- **De Gloria En Gloria** (Marcos Witt): 710º → **691º** (+19)
+- **Yellow** (Coldplay): 79º → **61º** (+18)
+- **Amor y Control** (Rubén Blades): 117º → **99º** (+18)
+- **Ela Ké Cavucadinha (part. CACAU CHUU)** (Gordinho Bolado): 52º → **35º** (+17)
+- **Preciosa Sangre** (Cesar Dario): 55º → **38º** (+17)
+- **No Hay Lugar Más Alto (part. Christine D'Clario)** (Miel San Marcos): 65º → **48º** (+17)
+- **Wind Of Change** (Scorpions): 222º → **206º** (+16)
+- **One And Only** (Adele): 663º → **647º** (+16)
+- **Don't Speak** (No Doubt): 130º → **115º** (+15)
+- **¿Por Qué Me Haces Llorar?** (Juan Gabriel): 197º → **182º** (+15)
+- **She Will Be Loved** (Maroon 5): 349º → **334º** (+15)
+- **Jane!** (The Long Faces): 448º → **433º** (+15)
+- **Obsesión (part. Judy Santos)** (Aventura): 95º → **81º** (+14)
+- **Sign of the Times** (Harry Styles): 107º → **93º** (+14)
+- **De Tal Manera** (Abel Zavala): 282º → **268º** (+14)
+- **Cinnamon Girl** (Lana Del Rey): 374º → **360º** (+14)
+- **Baby (feat. Ludacris)** (Justin Bieber): 430º → **416º** (+14)
+- **COQUETA (part. Fuerza Regida)** (Grupo Frontera): 463º → **449º** (+14)
+- **Otra Como Tú** (Eros Ramazzotti): 785º → **771º** (+14)
+- **El Amor** (Tito El Bambino): 971º → **957º** (+14)
+- **Tu Falta de Querer** (Mon Laferte): 89º → **76º** (+13)
+- **Daylight** (Taylor Swift): 731º → **718º** (+13)
+- **Será Porque Te Amo** (Ricchi e Poveri): 857º → **844º** (+13)
+- **Sweet Child O' Mine** (Guns N' Roses): 57º → **45º** (+12)
+- **Olvidame y Pega La Vuelta** (Pimpinela): 191º → **179º** (+12)
+- **Mirrors** (Justin Timberlake): 193º → **181º** (+12)
+- **One Of The Girls (feat. JENNIE & Lily-Rose Depp)** (The Weeknd): 722º → **710º** (+12)
+- **Have You Ever Seen The Rain** (Creedence Clearwater Revival): 83º → **72º** (+11)
+- **Eso y Más** (Joan Sebastian): 116º → **105º** (+11)
+- **Al Estar Aqui** (Danilo Montero): 358º → **347º** (+11)
+- **Cowboys And Angels** (George Michael): 880º → **869º** (+11)
+- **Alaba a Dios** (Danny Berrios): 23º → **13º** (+10)
+- **Santo Por Siempre** (Adoración La IBI): 36º → **26º** (+10)
+- **Día de Enero** (Shakira): 225º → **215º** (+10)
+- **Munasqechay** (Los Kjarkas): 340º → **330º** (+10)
+- **A Thousand Years** (Christina Perri): 341º → **331º** (+10)
+- **EL AMOR DE SU VIDA (part. Grupo Firme)** (Grupo Frontera): 424º → **414º** (+10)
+- **El Secreto** (Grupo 5): 48º → **39º** (+9)
+- **Hotel California** (Eagles): 135º → **126º** (+9)
+- **Digno (Worthy)** (Elevation Worship): 166º → **157º** (+9)
+- **Es Por Ti** (Juanes): 381º → **372º** (+9)
+- **Lose Control** (Teddy Swims): 606º → **597º** (+9)
+- **Tu Estás Aqui** (Marcela Gandara): 624º → **615º** (+9)
+- **Tu Carcel** (Los Enanitos Verdes): 718º → **709º** (+9)
+- **Hooligan** (BTS): 899º → **890º** (+9)
+- **Hong Kong (feat. Faye Wong)** (The Weeknd): 13º → **5º** (+8)
+- **Cuán Grande Es Él** (Rojo): 29º → **21º** (+8)
+- **Babydoll** (Jamie Miller): 75º → **67º** (+8)
+- **The One That Got Away** (Katy Perry): 88º → **80º** (+8)
+- **Abre Mis Ojos** (Danilo Montero): 151º → **143º** (+8)
+- **Simplemente Amigos** (Ana Gabriel): 275º → **267º** (+8)
+- **In Da Club** (50 Cent): 823º → **815º** (+8)
+- **Neblina (part. Ovy On The Drums)** (Anuel AA): 19º → **12º** (+7)
+- **Yeshua: Quiero Conocer a Jesús** (Llévame de Vuelta): 31º → **24º** (+7)
+- **Die With A Smile (feat. Bruno Mars)** (Lady Gaga): 51º → **44º** (+7)
+- **Count On Me** (Bruno Mars): 176º → **169º** (+7)
+- **Heaven** (Bryan Adams): 17º → **11º** (+6)
+- **Iris** (Goo Goo Dolls): 37º → **31º** (+6)
+- **What's Up?** (4 Non Blondes): 46º → **40º** (+6)
+- **Lose Yourself** (Eminem): 72º → **66º** (+6)
+- **Quiero Levantar Mis Manos** (Marcos Witt): 137º → **131º** (+6)
+- **Vuelve** (Anuel AA): 15º → **10º** (+5)
+- **Gracia Sublime Es** (En Espiritu Y En Verdad): 25º → **20º** (+5)
+- **Virgen** (Adolescent's Orquesta (Los Adolescentes)): 39º → **34º** (+5)
+- **Te Imagino** (Myke Towers): 84º → **79º** (+5)
+- **El Dios Que Adoramos (part. Adoración La IBI)** (Sovereign Grace Music): 214º → **209º** (+5)
+- **Eres Mía** (Romeo Santos): 228º → **223º** (+5)
+- **Everybody Wants To Rule The World** (Tears For Fears): 249º → **244º** (+5)
+- **Back To Black** (Amy Winehouse): 320º → **315º** (+5)
+- **Drive** (The Cars): 380º → **375º** (+5)
+- **Locked Out Of Heaven** (Bruno Mars): 503º → **498º** (+5)
+- **They Don't Care About Us** (Michael Jackson): 988º → **983º** (+5)
+- **Risk It All** (Bruno Mars): 18º → **14º** (+4)
+- **Photograph** (Ed Sheeran): 34º → **30º** (+4)
+- **Me Quedo** (Daddy Yankee): 41º → **37º** (+4)
+- **BbY WOW (part. Judeline y rusowsky)** (KAROL G): 47º → **43º** (+4)
+- **Careless Whisper** (George Michael): 98º → **94º** (+4)
+- **Es de Tejas** (Fuerza Regida): 125º → **121º** (+4)
+- **un x100to (part. Bad Bunny)** (Grupo Frontera): 172º → **168º** (+4)
+- **Dame Hombro (part. Kevin Wai)** (Bulin 47): 7º → **4º** (+3)
+- **Creep** (Radiohead): 9º → **6º** (+3)
+- **Everything On Fire** (Maia Toakley): 10º → **7º** (+3)
+- **Resenha dos Amigos 2.0 (Especial) (part. DG e Batidão Stronda)** (Resenha dos Amigos): 11º → **8º** (+3)
+- **California** (Los Vaguens): 21º → **18º** (+3)
+- **The End Of The World** (SIENNA SPIRO): 22º → **19º** (+3)
+- **Sexo Nama (part. De La Rose)** (Anuel AA): 28º → **25º** (+3)
+- **the cure** (Olivia Rodrigo): 66º → **63º** (+3)
+- **UNETHICAL** (Faouzia): 67º → **64º** (+3)
+- **How Deep Is Your Love** (Bee Gees): 105º → **102º** (+3)
+- **Wonderwall** (Oasis): 106º → **103º** (+3)
+- **Young And Beautiful** (Lana Del Rey): 444º → **441º** (+3)
+- **Señora de Las Cuatro Décadas** (Ricardo Arjona): 520º → **517º** (+3)
+- **Entrégame Tu Amor** (Los Inquietos del Vallenato): 674º → **671º** (+3)
+- **Tu Con El** (Frankie Ruiz): 882º → **879º** (+3)
 
 ## 🚀 Novas Entradas no Top
-- Nenhuma música inédita detectada hoje.
+- **New Year's Day** (U2) - Apareceu direto na posição **140º**
+- **New Year’s Day** (Taylor Swift) - Apareceu direto na posição **172º**
+- **Happiest Year** (Jaymes Young) - Apareceu direto na posição **183º**
+- **expectations** (Olivia Rodrigo) - Apareceu direto na posição **289º**
+- **NO ME QUIERO CASAR** (Bad Bunny) - Apareceu direto na posição **415º**
+- **Flor de Capomo** (Los Cadetes de Linares) - Apareceu direto na posição **422º**
+- **5 Pa Las Doce** (Gabino Pampini) - Apareceu direto na posição **446º**
+- **Happy New Year** (ABBA) - Apareceu direto na posição **451º**
+- **Si Te Pica Es Porque Eres Tú** (Rawayana) - Apareceu direto na posição **493º**
+- **Mikrokosmos (소우주)** (BTS) - Apareceu direto na posição **506º**
+- **​​is it new years yet?** (Sabrina Carpenter) - Apareceu direto na posição **571º**
+- **In The Air Tonight** (Phil Collins) - Apareceu direto na posição **621º**
+- **I Gotta Feeling** (Black Eyed Peas) - Apareceu direto na posição **626º**
+- **Firework** (Katy Perry) - Apareceu direto na posição **641º**
+- **La Puerta Negra** (Los Tigres Del Norte) - Apareceu direto na posição **649º**
+- **Con Te Partirò** (Andrea Bocelli) - Apareceu direto na posição **651º**
+- **La Cadena Del Chisme** (Edgardo Ramirez) - Apareceu direto na posição **706º**
+- **Dios de Generaciones** (David Scarpeta) - Apareceu direto na posição **722º**
+- **Bitter Sweet Symphony** (The Verve) - Apareceu direto na posição **723º**
+- **G.O.A.T.** (Diljit Dosanjh) - Apareceu direto na posição **730º**
+- **Gritan Cantan** (M'Kaddesh) - Apareceu direto na posição **731º**
+- **Conselho** (Grupo Revelação) - Apareceu direto na posição **739º**
+- **Jubilo Medley** (Apostolic Assembly) - Apareceu direto na posição **747º**
+- **Siempre a Tiempo** (Elevation Worship) - Apareceu direto na posição **748º**
+- **MIX MI VECINA** (LIZ GARAY) - Apareceu direto na posição **767º**
+- **Abres Camino (part. Joel Contreras)** (Rojo) - Apareceu direto na posição **779º**
+- **Legendary Lovers** (Katy Perry) - Apareceu direto na posição **781º**
+- **Las Medias Negras** (Hermanos Zamarron Y Sus Caporales) - Apareceu direto na posição **782º**
+- **Celebra Victorioso** (Juan Carlos Alvarado) - Apareceu direto na posição **789º**
+- **Cristo Yo Te Amo** (Vino Nuevo) - Apareceu direto na posição **791º**
+- **Morni** (Diljit Dosanjh) - Apareceu direto na posição **798º**
+- **Las Avispas** (Juan Luis Guerra 4.40) - Apareceu direto na posição **800º**
+- **Alistate Que Pronto Viene El Rey** (New Wine) - Apareceu direto na posição **807º**
+- **He Decidido Seguir a Cristo** (Himnario Adventista) - Apareceu direto na posição **817º**
+- **First Of The Year** (Cuco) - Apareceu direto na posição **818º**
+- **El Karma** (Dayanara) - Apareceu direto na posição **823º**
+- **Ain't In LA** (ADÉLA) - Apareceu direto na posição **825º**
+- **Three Little Birds** (Bob Marley) - Apareceu direto na posição **836º**
+- **Nuestro Sueño** (Grupo Niche) - Apareceu direto na posição **838º**
+- **Gózate Delante Del Señor** (Inspiracion) - Apareceu direto na posição **841º**
+- **Tattoo** (La Unica Tropical) - Apareceu direto na posição **846º**
+- **Vamos a Cantar** (En Espiritu Y En Verdad) - Apareceu direto na posição **853º**
+- **Yo Soy Diosa** (Loli Cósmica) - Apareceu direto na posição **863º**
+- **Nunca Es Suficiente** (Natalia Lafourcade) - Apareceu direto na posição **866º**
+- **Que Me Lleve El Diablo** (Ramón Ayala Y Sus Bravos Del Norte) - Apareceu direto na posição **868º**
+- **30 Cartas** (Julión Álvarez y Su Norteño Banda) - Apareceu direto na posição **870º**
+- **El Alfarero (part. Veronica Leal)** (Alex Campos) - Apareceu direto na posição **872º**
+- **La Flaca** (Jarabe de Palo) - Apareceu direto na posição **873º**
+- **Ya Lo Sé** (Jenni Rivera) - Apareceu direto na posição **875º**
+- **Tamadre** (M3loon) - Apareceu direto na posição **876º**
+- **Halo** (Beyoncé) - Apareceu direto na posição **880º**
+- **Sirena Encantada** (Miguel Morales) - Apareceu direto na posição **887º**
+- **Sublime Gracia** (Blest) - Apareceu direto na posição **891º**
+- **Todo Se Lo Debo a El** (Divino) - Apareceu direto na posição **896º**
+- **La Ley Del Monte** (Vicente Fernández) - Apareceu direto na posição **898º**
+- **Qing Fei de Yi** (Harlem Yu) - Apareceu direto na posição **899º**
+- **La Bondad de Dios (part. Essencial Worship)** (Blanca) - Apareceu direto na posição **900º**
+- **Cómo Te Extraño Mi Amor** (Leo Dan) - Apareceu direto na posição **902º**
+- **Me Sacaron Del Tenampa** (Ramón Ayala Y Sus Bravos Del Norte) - Apareceu direto na posição **905º**
+- **Starboy (feat. Daft Punk)** (The Weeknd) - Apareceu direto na posição **908º**
+- **El Rey Te Mandó a Llamar** (Danny Berrios) - Apareceu direto na posição **911º**
+- **Trae El Cielo Aquí** (Barak) - Apareceu direto na posição **916º**
+- **Goodness of God (feat. Jenn Johnson)** (Bethel Music) - Apareceu direto na posição **922º**
+- **What a Wonderful World** (Louis Armstrong) - Apareceu direto na posição **928º**
+- **Entre Tú Y Mil Mares** (Laura Pausini) - Apareceu direto na posição **930º**
+- **Es Mentiroso** (Olga Tañon) - Apareceu direto na posição **931º**
+- **El Doctorado** (Tony Dize) - Apareceu direto na posição **932º**
+- **Lavame En Tu Sangre Salvador** (Marcos Vidal) - Apareceu direto na posição **934º**
+- **El Viejo Del Sombrerón (part. La Morocha)** (La Sonora Dinamita) - Apareceu direto na posição **936º**
+- **Please, Please, Please, Let Me Get What I Want** (The Smiths) - Apareceu direto na posição **939º**
+- **Poderoso Dios** (Marcos Witt) - Apareceu direto na posição **940º**
+- **Gasolina** (Daddy Yankee) - Apareceu direto na posição **943º**
+- **Don't Stop Me Now** (Queen) - Apareceu direto na posição **945º**
+- **Rodeado (part. Tba Worship, Misael J y Carolina Ponciano)** (Grupo Hope) - Apareceu direto na posição **953º**
+- **八方來財·因果** (揽佬 SKAI ISYOURGOD) - Apareceu direto na posição **954º**
+- **Tres Veces Te Engañe** (Paquita La Del Barrio) - Apareceu direto na posição **956º**
+- **Oh moradora de Sion** (Jaime Murrell) - Apareceu direto na posição **960º**
+- **Born To Die** (Lana Del Rey) - Apareceu direto na posição **961º**
+- **Run BTS (달려라 방탄)** (BTS) - Apareceu direto na posição **963º**
+- **El Preso** (Fruko y Sus Tesos) - Apareceu direto na posição **965º**
+- **Empire State Of Mind (feat. Alicia Keys)** (JAY-Z) - Apareceu direto na posição **968º**
+- **CASI (part. Dat Polo)** (Jota Narbaja) - Apareceu direto na posição **970º**
+- **Start Of Something New** (High School Musical) - Apareceu direto na posição **971º**
+- **Cómo Te Voy a Olvidar** (Los Ángeles Azules) - Apareceu direto na posição **972º**
+- **Pon Aceite En Mi Lámpara** (Scandinavian Metal Praise) - Apareceu direto na posição **973º**
+- **Santo Jesús** (Melissa Quiles) - Apareceu direto na posição **974º**
+- **El Toque de Su Gloria** (Isabelle Valdez) - Apareceu direto na posição **975º**
+- **Believer** (Imagine Dragons) - Apareceu direto na posição **976º**
+- **Sube Sube Sube Nuestra Alabanza** (New Wine) - Apareceu direto na posição **977º**
+- **Cuando Pienso** (Miel San Marcos) - Apareceu direto na posição **980º**
+- **Te He Prometido** (Leo Dan) - Apareceu direto na posição **984º**
+- **Hay Poder** (Marcos Witt) - Apareceu direto na posição **991º**
+- **Mi Razón de Ser** (Banda MS de Sergio Lizárraga) - Apareceu direto na posição **992º**
+- **West Coast** (Lana Del Rey) - Apareceu direto na posição **993º**
+- **Como En El Cielo** (Miel San Marcos) - Apareceu direto na posição **994º**
+- **Siempre Seré** (Tito Rojas) - Apareceu direto na posição **995º**
+- **I Will Survive** (Gloria Gaynor) - Apareceu direto na posição **998º**
+- **Óleo de Alegria (part. Ovídio Barrios)** (Miel San Marcos) - Apareceu direto na posição **1000º**
